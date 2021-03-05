@@ -7,6 +7,7 @@ Over the course of an iteration the contents of the Insiders builds will change 
 
 
 ## Build (March 04, 2021)
-* Fixes for arm64 laptops
+* Added a message alerting users to instabilities on Apple M1 devices.
+* Fixed an issue installing dependencies when multiple VS Code instances are open.
 
 
