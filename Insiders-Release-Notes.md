@@ -5,3 +5,8 @@ Over the course of an iteration the contents of the Insiders builds will change 
 
 * [Current month's Release Notes on GitHub](https://github.com/GoogleCloudPlatform/cloud-code-vscode/blob/master/CHANGELOG.md)
 
+
+## Build (March 04, 2021)
+* Fixes for arm64 laptops
+
+
