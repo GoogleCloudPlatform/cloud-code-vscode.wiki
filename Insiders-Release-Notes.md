@@ -6,6 +6,12 @@ Over the course of an iteration the contents of the Insiders builds will change 
 * [Current month's Release Notes on GitHub](https://github.com/GoogleCloudPlatform/cloud-code-vscode/blob/master/CHANGELOG.md)
 * [Talk to us](https://join.slack.com/t/googlecloud-community/shared_invite/zt-erdf4ity-8ZMUQ18DYV~5hkbZ~gCswg): Connect to the Cloud Code development team by joining our #cloud-code Slack channel
 
+## Build (August 12, 2021)
+* Output Logging beta
+* Retry logic for debugging
+* Welcome page update
+* styling fixes 
+* general reliability fixes and improvements 
 
 ## Build (March 04, 2021)
 * Updates to Java and Dotnet sample applications to support Apple M1 devices.
