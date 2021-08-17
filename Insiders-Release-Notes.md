@@ -6,6 +6,12 @@ Over the course of an iteration the contents of the Insiders builds will change 
 * [Current month's Release Notes on GitHub](https://github.com/GoogleCloudPlatform/cloud-code-vscode/blob/master/CHANGELOG.md)
 * [Talk to us](https://join.slack.com/t/googlecloud-community/shared_invite/zt-erdf4ity-8ZMUQ18DYV~5hkbZ~gCswg): Connect to the Cloud Code development team by joining our #cloud-code Slack channel
 
+## Build (August 17, 2021)
+* HaTS - Web-view Refresh(CSAT & NPS question)
+* HaTS - increase stability rate.
+* Output Logging beta
+* Logging fixes
+
 ## Build (August 12, 2021)
 * Output Logging beta
 * Retry logic for debugging
