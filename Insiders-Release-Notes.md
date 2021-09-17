@@ -6,6 +6,11 @@ Over the course of an iteration the contents of the Insiders builds will change 
 * [Current month's Release Notes on GitHub](https://github.com/GoogleCloudPlatform/cloud-code-vscode/blob/master/CHANGELOG.md)
 * [Talk to us](https://join.slack.com/t/googlecloud-community/shared_invite/zt-erdf4ity-8ZMUQ18DYV~5hkbZ~gCswg): Connect to the Cloud Code development team by joining our #cloud-code Slack channel
 
+## Build (September 16, 2021)
+* Apigee feature beta
+* Output Logging performance and UX improvement
+* HaTS - reduced time to survey
+
 ## Build (August 17, 2021)
 * HaTS - Web-view Refresh(CSAT & NPS question)
 * HaTS - increase stability rate.
