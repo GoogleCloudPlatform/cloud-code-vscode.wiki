@@ -7,7 +7,7 @@ Over the course of an iteration the contents of the Insiders builds will change 
 * [Talk to us](https://join.slack.com/t/googlecloud-community/shared_invite/zt-erdf4ity-8ZMUQ18DYV~5hkbZ~gCswg): Connect to the Cloud Code development team by joining our #cloud-code Slack channel
 
 ## Build (September 16, 2021)
-* Apigee feature beta
+* [Apigee](https://cloud.google.com/apigee/docs/api-platform/get-started/what-apigee) feature beta available in VSCode.
 * Output Logging performance and UX improvement
 * HaTS - reduced time to survey
 
