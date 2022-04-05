@@ -8,7 +8,7 @@ Over the course of an iteration the contents of the Insiders builds will change 
 
 ## Build (April 05, 2022)
 * [Unified activity bar in Cloud Code](https://cloud.google.com/code/docs/vscode/insiders#single-cloud-code-icon-and-customized-experience) 
-* GCE Virtual Machines beta
+* GCE Virtual Machines integration & explorer beta
 
 ## Build (March 03, 2022)
 * Fix Cloud Code empty output on Windows
