@@ -6,6 +6,9 @@ Over the course of an iteration the contents of the Insiders builds will change 
 * [Current month's Release Notes on GitHub](https://github.com/GoogleCloudPlatform/cloud-code-vscode/blob/master/CHANGELOG.md)
 * [Talk to us](https://join.slack.com/t/googlecloud-community/shared_invite/zt-erdf4ity-8ZMUQ18DYV~5hkbZ~gCswg): Connect to the Cloud Code development team by joining our #cloud-code Slack channel
 
+## Build (April 19, 2022)
+* Further GCE Virtual Machines feature integration 
+
 ## Build (April 05, 2022)
 * [Unified activity bar in Cloud Code](https://cloud.google.com/code/docs/vscode/insiders#single-cloud-code-icon-and-customized-experience) 
 * GCE Virtual Machines integration & explorer beta
