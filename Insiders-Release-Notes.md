@@ -6,6 +6,9 @@ Over the course of an iteration the contents of the Insiders builds will change 
 * [Current month's Release Notes on GitHub](https://github.com/GoogleCloudPlatform/cloud-code-vscode/blob/master/CHANGELOG.md)
 * [Talk to us](https://join.slack.com/t/googlecloud-community/shared_invite/zt-erdf4ity-8ZMUQ18DYV~5hkbZ~gCswg): Connect to the Cloud Code development team by joining our #cloud-code Slack channel
 
+## Build (Nov 11, 2022)
+* Google Cloud Function integration & explorer beta, [learn more](https://cloud.google.com/code/docs/vscode/create-deploy-function)
+
 ## Build (Sep 9, 2022)
 * Cloud Code for VSCode VSIX is now verifiable using the VsixSignTool, [learn more](https://cloud.google.com/code/docs/vscode/install#optional_verifying_vsix_using_vsixsigntool).
 * Improved code snippet accuracy and UX for the Cloud APIs explorer including some new features.
