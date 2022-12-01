@@ -6,11 +6,18 @@ Over the course of an iteration the contents of the Insiders builds will change 
 * [Current month's Release Notes on GitHub](https://github.com/GoogleCloudPlatform/cloud-code-vscode/blob/master/CHANGELOG.md)
 * [Talk to us](https://join.slack.com/t/googlecloud-community/shared_invite/zt-erdf4ity-8ZMUQ18DYV~5hkbZ~gCswg): Connect to the Cloud Code development team by joining our #cloud-code Slack channel
 
+## Build (Dec 1, 2022)
+* Add prompts to enable Cloud Functions dependency APIs when deploying a function.
+* Add support to Cloud Functions explorer for workspaces containing multiple workspace folders.
+* Change hover over icons for Cloud Functions explorer.
+* Update verbiage on Cloud Functions deploy and invoke function quick picks.
+* Add support for invoking Cloud Function via json file.
+
 ## Build (Nov 16, 2022)
-* Fix issue with GoogleCloud Function invoke function with json file on Windows.
+* Fix issue with Cloud Function invoke function with json file on Windows.
 
 ## Build (Nov 15, 2022)
-* Fix issue with Google Cloud Function build failure in Windows. 
+* Fix issue with Cloud Function build failure in Windows. 
 
 ## Build (Nov 11, 2022)
 * Google Cloud Function integration & explorer beta, [learn more](https://cloud.google.com/code/docs/vscode/create-deploy-function)
