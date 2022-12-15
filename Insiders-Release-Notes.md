@@ -6,6 +6,11 @@ Over the course of an iteration the contents of the Insiders builds will change 
 * [Current month's Release Notes on GitHub](https://github.com/GoogleCloudPlatform/cloud-code-vscode/blob/master/CHANGELOG.md)
 * [Talk to us](https://join.slack.com/t/googlecloud-community/shared_invite/zt-erdf4ity-8ZMUQ18DYV~5hkbZ~gCswg): Connect to the Cloud Code development team by joining our #cloud-code Slack channel
 
+
+## Build (Dec 14, 2022)
+* Fix an error when deploying a Gen 1 function created via Cloud Console. 
+* Add error notification when invoking a non-HTTP(S) function.
+
 ## Build (Dec 1, 2022)
 * Add prompts to enable Cloud Functions dependency APIs when deploying a function.
 * Add support to Cloud Functions explorer for workspaces containing multiple workspace folders.
