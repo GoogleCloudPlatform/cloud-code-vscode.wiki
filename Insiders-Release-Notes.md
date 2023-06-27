@@ -6,6 +6,9 @@ Over the course of an iteration the contents of the Insiders builds will change 
 * [Current month's Release Notes on GitHub](https://github.com/GoogleCloudPlatform/cloud-code-vscode/blob/master/CHANGELOG.md)
 * [Talk to us](https://join.slack.com/t/googlecloud-community/shared_invite/zt-erdf4ity-8ZMUQ18DYV~5hkbZ~gCswg): Connect to the Cloud Code development team by joining our #cloud-code Slack channel
 
+## Build (June 26, 2023)
+* Add new 1st Party Authentication mechanism, [learn more](https://cloud.google.com/code/docs/vscode/install#log_in_to)
+
 ## Build (Jan 5, 2023)
 * Add some missing error handling
 * Improve temp folder handling for Cloud Functions
